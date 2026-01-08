@@ -1,0 +1,12 @@
+# Print a message
+print("Hello, world!")
+
+# Variables
+name = "Alice"
+age = 25
+
+# Conditional logic
+if age >= 18:
+    print(name, "is an adult.")
+else:
+    print(name, "is a minor.")
